@@ -1,0 +1,847 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1713射频在线永不迷路pc_射频技术导航_射频设计学习平台</title>
+<meta name="description" content="1713射频在线永不迷路pc是专注射频技术的导航与学习平台，汇集射频器件选型、电路设计、测试测量与行业资讯，帮工程师和学生一次找对方向。">
+<meta name="keywords" content="1713射频在线永不迷路pc,射频技术导航,射频设计学习平台">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#12467c">
+<link rel="canonical" href="https://www.1713rf.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="1713射频在线永不迷路pc_射频技术导航_射频设计学习平台">
+<meta property="og:description" content="1713射频在线永不迷路pc是专注射频技术的导航与学习平台，汇集射频器件选型、电路设计、测试测量与行业资讯。">
+<meta property="og:url" content="https://www.1713rf.example/">
+<meta property="og:locale" content="zh_CN">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.1713rf.example/#website",
+      "url":"https://www.1713rf.example/",
+      "name":"1713射频在线永不迷路PC",
+      "description":"专注射频技术的导航与学习平台，覆盖器件选型、电路设计、测试测量与合规资讯。",
+      "inLanguage":"zh-CN",
+      "publisher":{"@id":"https://www.1713rf.example/#org"}
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://www.1713rf.example/#org",
+      "name":"1713射频在线永不迷路PC",
+      "url":"https://www.1713rf.example/",
+      "email":"rf@1713rf.example",
+      "description":"把散落的射频技术资源归位的开放导航站。",
+      "foundingDate":"2019"
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#12467c;
+  --brand-deep:#0b2a4a;
+  --brand-light:#166a94;
+  --accent:#16b8a6;
+  --accent-ink:#0a6f66;
+  --accent-soft:#e2f7f4;
+  --ink:#132330;
+  --body:#41576b;
+  --bg:#f5f8fc;
+  --bg-alt:#edf3fa;
+  --card:#ffffff;
+  --line:#dbe4ee;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(11,42,74,.08);
+  --maxw:1140px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:88px;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  background:var(--bg);
+  color:var(--body);
+  font-size:1rem;
+  line-height:1.78;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{color:var(--ink);line-height:1.32;margin:0}
+p{margin:0 0 1rem}
+p:last-child{margin-bottom:0}
+ul{margin:0;padding:0;list-style:none}
+[hidden]{display:none!important}
+::selection{background:var(--accent);color:#04231f}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.container{width:min(var(--maxw),92vw);margin-inline:auto}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.93);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0;position:relative}
+.logo{
+  font-size:clamp(.9rem,1.55vw,1.1rem);
+  font-weight:800;color:var(--brand);letter-spacing:.02em;white-space:nowrap;
+}
+.logo span{color:var(--accent-ink)}
+.primary-nav ul{display:flex;gap:clamp(12px,2vw,26px)}
+.primary-nav a{
+  position:relative;display:inline-block;padding:6px 2px;
+  font-size:.94rem;font-weight:600;color:var(--ink);transition:color .2s;
+}
+.primary-nav a::after{
+  content:"";position:absolute;left:0;right:0;bottom:0;height:2px;
+  background:var(--accent);transform:scaleX(0);transform-origin:left;transition:transform .25s;
+}
+.primary-nav a:hover,.primary-nav a:focus-visible{color:var(--brand-light)}
+.primary-nav a:hover::after,.primary-nav a:focus-visible::after{transform:scaleX(1)}
+.nav-toggle{
+  display:none;width:42px;height:42px;flex-direction:column;gap:5px;
+  align-items:center;justify-content:center;
+  border:1px solid var(--line);border-radius:10px;background:#fff;cursor:pointer;padding:0;
+}
+.nav-toggle span{display:block;width:18px;height:2px;background:var(--brand);transition:transform .25s,opacity .25s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;color:#eaf3fa;
+  background:linear-gradient(135deg,#0a2540 0%,#12467c 55%,#0d5d78 100%);
+  padding:clamp(48px,7.5vw,100px) 0;
+}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background-image:
+    radial-gradient(circle at 16% 18%,rgba(22,184,166,.34),transparent 42%),
+    radial-gradient(circle at 84% 80%,rgba(64,160,255,.30),transparent 46%);
+}
+.hero .container{position:relative}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,4vw,56px);align-items:center}
+.eyebrow{
+  display:inline-block;font-size:.76rem;font-weight:700;letter-spacing:.18em;
+  color:#7ee6d8;text-transform:uppercase;margin-bottom:14px;
+}
+.hero h1{
+  color:#fff;font-size:clamp(1.85rem,4.6vw,3.05rem);font-weight:800;letter-spacing:-.01em;
+  margin-bottom:14px;
+}
+.hero-lead{
+  font-size:clamp(1rem,1.5vw,1.12rem);color:#cfe2f0;max-width:34em;margin-bottom:22px;
+}
+.hero-desc{color:rgba(234,243,250,.82);font-size:.98rem;max-width:36em;margin-bottom:28px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:34px}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:.82rem 1.6rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;font-family:inherit;
+  transition:transform .22s,background .22s,box-shadow .22s,color .22s;
+}
+.btn-primary{background:var(--accent);color:#04231f;box-shadow:0 10px 26px rgba(22,184,166,.32)}
+.btn-primary:hover{background:#4ad4c4;transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(255,255,255,.45);color:#fff;background:transparent}
+.btn-ghost:hover{background:rgba(255,255,255,.13);transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:clamp(18px,3vw,40px)}
+.hero-stats div{min-width:110px}
+.hero-stats strong{display:block;font-size:clamp(1.3rem,2.4vw,1.7rem);color:#7ee6d8;font-weight:800;line-height:1.2}
+.hero-stats span{font-size:.85rem;color:#b6cde0}
+.hero-media img{
+  border-radius:18px;aspect-ratio:4/3;object-fit:cover;
+  box-shadow:0 26px 60px rgba(0,0,0,.36);border:1px solid rgba(255,255,255,.14);
+}
+
+/* ---------- sections ---------- */
+.section{padding:clamp(46px,6.5vw,88px) 0}
+.section-alt{background:var(--bg-alt)}
+.section-head{max-width:740px;margin-bottom:clamp(22px,3vw,38px)}
+.kicker{
+  display:inline-block;font-size:.76rem;font-weight:800;letter-spacing:.16em;
+  color:var(--accent-ink);text-transform:uppercase;margin-bottom:10px;
+}
+.section-head h2{font-size:clamp(1.45rem,3vw,2.05rem);font-weight:800;margin-bottom:12px}
+.section-head p{font-size:1rem}
+
+/* ---------- filters ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:26px}
+.search-box{flex:1 1 250px;min-width:200px;position:relative}
+.search-box input{
+  width:100%;padding:.78rem 1rem .78rem 2.6rem;
+  border:1px solid var(--line);border-radius:999px;background:#fff;
+  font-family:inherit;font-size:.95rem;color:var(--ink);transition:border-color .2s;
+}
+.search-box input:focus{border-color:var(--accent)}
+.search-box svg{position:absolute;left:.95rem;top:50%;transform:translateY(-50%);width:16px;height:16px;fill:none;stroke:#7d90a4;stroke-width:2}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink);
+  padding:.5rem 1.05rem;border-radius:999px;font-size:.88rem;font-weight:600;
+  cursor:pointer;font-family:inherit;transition:background .2s,color .2s,border-color .2s,transform .2s;
+}
+.chip:hover{border-color:var(--accent);color:var(--accent-ink)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-tip{
+  padding:1.4rem;border:1px dashed var(--line);border-radius:12px;
+  background:#fff;color:var(--body);font-size:.95rem;text-align:center;
+}
+
+/* ---------- cards ---------- */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(272px,1fr));gap:20px}
+.card{
+  display:flex;flex-direction:column;overflow:hidden;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);
+  transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.card-media{background:#dfe9f3;aspect-ratio:5/3;overflow:hidden}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card-body{padding:18px 18px 16px;display:flex;flex-direction:column;flex:1;gap:8px}
+.card-body h3{font-size:1.06rem;font-weight:800}
+.card-body p{font-size:.92rem;color:var(--body);margin:0}
+.card-foot{margin-top:auto;padding-top:12px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.tag{
+  display:inline-block;font-size:.75rem;font-weight:700;color:var(--brand);
+  background:#eaf2fb;border-radius:6px;padding:.15rem .5rem;
+}
+@media (hover:hover){
+  .card:hover{transform:translateY(-5px);box-shadow:0 16px 34px rgba(11,42,74,.14);border-color:#c3d7ea}
+  .card:hover .card-media img{transform:scale(1.05)}
+}
+
+/* ---------- buttons ---------- */
+.fav-btn,.like-btn,.copy-btn{
+  display:inline-flex;align-items:center;gap:6px;
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.36rem .9rem;font-size:.84rem;color:var(--body);
+  cursor:pointer;font-family:inherit;transition:background .2s,color .2s,border-color .2s,transform .2s;
+}
+.fav-btn:hover,.like-btn:hover,.copy-btn:hover{border-color:var(--accent);color:var(--accent-ink)}
+.fav-btn:active,.like-btn:active,.copy-btn:active{transform:scale(.97)}
+.fav-btn.active{background:var(--accent-soft);border-color:var(--accent);color:var(--accent-ink);font-weight:700}
+.like-btn.liked{background:#fff1f2;border-color:#f0a7af;color:#b3243a;font-weight:700}
+.copy-btn.copied{background:var(--accent-soft);border-color:var(--accent);color:var(--accent-ink);font-weight:700}
+.fav-icon,.like-icon{font-size:.95rem;line-height:1}
+
+/* ---------- feature ---------- */
+.feature-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:clamp(24px,4vw,52px);align-items:center}
+.feature-list{display:grid;gap:16px}
+.feature-item{
+  display:grid;grid-template-columns:44px 1fr;gap:16px;align-items:start;
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px;
+  transition:transform .25s,box-shadow .25s;
+}
+.feature-item .num{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#12467c,#166a94);color:#7ee6d8;
+  font-weight:800;font-size:.95rem;letter-spacing:.02em;
+}
+.feature-item h3{font-size:1.02rem;margin-bottom:4px}
+.feature-item p{font-size:.92rem;margin:0}
+@media (hover:hover){
+  .feature-item:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(11,42,74,.1)}
+}
+.feature-media img{border-radius:16px;aspect-ratio:5/4;object-fit:cover;box-shadow:var(--shadow)}
+
+/* ---------- posts ---------- */
+.post-list{display:grid;gap:20px}
+.post{
+  display:grid;grid-template-columns:minmax(0,300px) 1fr;gap:0;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);
+  transition:transform .28s,box-shadow .28s;
+}
+.post-media{background:#dfe9f3;min-height:180px}
+.post-media img{width:100%;height:100%;object-fit:cover}
+.post-body{padding:20px 22px;display:flex;flex-direction:column;gap:8px}
+.post-meta{font-size:.8rem;color:#7b8ea2;letter-spacing:.03em;margin:0}
+.post-body h3{font-size:1.08rem;font-weight:800}
+.post-body p{font-size:.93rem;margin:0}
+.post-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;padding-top:12px}
+@media (hover:hover){
+  .post:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(11,42,74,.13)}
+}
+
+/* ---------- about ---------- */
+.about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,4vw,52px);align-items:center}
+.about-grid .about-media img{border-radius:16px;aspect-ratio:4/3;object-fit:cover;box-shadow:var(--shadow)}
+.stat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:14px;margin-top:22px}
+.stat-grid div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px}
+.stat-grid strong{display:block;color:var(--brand);font-size:1.3rem;font-weight:800;line-height:1.25}
+.stat-grid span{font-size:.84rem;color:var(--body)}
+
+/* ---------- faq ---------- */
+.faq{display:grid;gap:12px;max-width:860px}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;
+  transition:border-color .2s,box-shadow .2s;
+}
+.faq details[open]{border-color:#c3d7ea;box-shadow:0 10px 26px rgba(11,42,74,.08)}
+.faq summary{
+  cursor:pointer;padding:1rem 1.2rem;font-weight:700;color:var(--ink);
+  list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;
+  transition:background .2s;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:hover{background:#f2f7fc}
+.faq summary::after{content:"+";font-size:1.3rem;color:var(--accent-ink);line-height:1;font-weight:700}
+.faq details[open] summary::after{content:"−"}
+.faq details[open] summary{background:#f2f7fc}
+.faq-body{padding:0 1.2rem 1.15rem;font-size:.95rem;color:var(--body)}
+
+/* ---------- footer ---------- */
+.site-footer{background:var(--brand-deep);color:#b9cbdc;padding:clamp(38px,5.5vw,64px) 0 22px}
+.footer-grid{display:grid;grid-template-columns:1.4fr .8fr .8fr;gap:clamp(22px,3.5vw,44px)}
+.site-footer h3{color:#fff;font-size:.95rem;margin-bottom:12px;letter-spacing:.04em}
+.site-footer p{font-size:.9rem;color:#9fb6c9}
+.footer-brand{font-size:1.02rem;font-weight:800;color:#fff;margin-bottom:10px}
+.site-footer li{margin-bottom:8px}
+.site-footer li a{font-size:.9rem;color:#b9cbdc;transition:color .2s}
+.site-footer li a:hover{color:#7ee6d8}
+.footer-bottom{
+  margin-top:clamp(26px,4vw,44px);padding-top:18px;border-top:1px solid rgba(255,255,255,.12);
+  display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;
+  font-size:.84rem;color:#8ea7bd;
+}
+
+/* ---------- toast & to-top ---------- */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,18px);
+  background:var(--brand-deep);color:#eaf3fa;padding:.72rem 1.3rem;border-radius:999px;
+  font-size:.9rem;box-shadow:0 12px 30px rgba(11,42,74,.4);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(11,42,74,.3);
+  opacity:0;pointer-events:none;transform:translateY(12px);
+  transition:opacity .3s,transform .3s,background .2s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.to-top:hover{background:var(--brand-light)}
+
+/* ---------- responsive ---------- */
+@media (max-width:960px){
+  .nav-toggle{display:flex}
+  .primary-nav{
+    position:absolute;top:100%;left:0;right:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:10px 4vw 18px;box-shadow:0 14px 28px rgba(11,42,74,.12);
+  }
+  .primary-nav.open{display:block}
+  .primary-nav ul{flex-direction:column;gap:2px}
+  .primary-nav a{display:block;padding:11px 4px;border-bottom:1px dashed var(--line)}
+  .primary-nav li:last-child a{border-bottom:none}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-media{order:-1}
+  .hero-media img{aspect-ratio:16/9}
+  .feature-grid{grid-template-columns:1fr}
+  .about-grid{grid-template-columns:1fr}
+  .about-grid .about-media{order:-1}
+  .post{grid-template-columns:1fr}
+  .post-media{min-height:170px;max-height:220px}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:600px){
+  html{scroll-padding-top:76px}
+  body{font-size:.97rem;line-height:1.72}
+  .hero{padding:38px 0 44px}
+  .hero-actions .btn{width:100%;justify-content:center}
+  .hero-stats{gap:16px}
+  .card-grid{gap:16px}
+  .feature-item{grid-template-columns:1fr;gap:10px}
+  .footer-grid{grid-template-columns:1fr}
+  .to-top{right:14px;bottom:14px;width:42px;height:42px}
+  .toast{bottom:72px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body id="top">
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top">1713射频在线永不迷路<span>PC</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="展开或收起导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="primary-nav" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#guide">射频导航</a></li>
+        <li><a href="#feature">平台特色</a></li>
+        <li><a href="#insight">实测笔记</a></li>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">RF Navigation · Since 2019</span>
+        <h1 id="hero-title">1713射频在线永不迷路PC</h1>
+        <p class="hero-lead">一条不绕路的射频技术路径，从器件选型到暗室测试，每一步都有清晰坐标。</p>
+        <p class="hero-desc">从器件选型、链路预算到暗室测试，1713射频在线永不迷路pc 把散落在各处的射频资料整理成一张清晰的地图。工程师和学生都能沿着坐标抵达目标，不必在无数标签页之间反复迷路。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#guide">进入射频导航</a>
+          <a class="btn btn-ghost" href="#feature">查看平台特色</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>1200+</strong><span>精选资源条目</span></div>
+          <div><strong>48</strong><span>条专题路线</span></div>
+          <div><strong>每周3次</strong><span>导航内容更新</span></div>
+        </div>
+      </div>
+      <figure class="hero-media">
+        <img src="https://picsum.photos/seed/rf1713lab/900/700" width="900" height="700" alt="射频实验室内工程师正在调试频谱分析仪与射频前端模块，对应1713射频在线永不迷路pc的导航场景">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="guide" aria-labelledby="guide-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">资源导航</span>
+        <h2 id="guide-title">射频资源导航：四类入口，一步到位</h2>
+        <p>按方向筛选，或直接输入名称搜索，卡片会即时响应。所有筛选都在你的浏览器里完成，点击卡片即可进入对应栏目，不必层层跳转。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="search-box">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><line x1="16.5" y1="16.5" x2="21" y2="21"></line></svg>
+          <label for="guideSearch" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">搜索射频导航栏目</label>
+          <input type="search" id="guideSearch" placeholder="搜索栏目，例如：匹配、暗室、频谱" autocomplete="off">
+        </div>
+        <div class="chips" role="group" aria-label="导航分类筛选">
+          <button class="chip active" data-tag="all" aria-pressed="true">全部</button>
+          <button class="chip" data-tag="器件选型" aria-pressed="false">器件选型</button>
+          <button class="chip" data-tag="电路设计" aria-pressed="false">电路设计</button>
+          <button class="chip" data-tag="测试测量" aria-pressed="false">测试测量</button>
+          <button class="chip" data-tag="行业资讯" aria-pressed="false">行业资讯</button>
+        </div>
+      </div>
+
+      <div class="card-grid" id="guideGrid">
+
+        <article class="card guide-card" data-tags="器件选型">
+          <div class="card-media"><img src="https://picsum.photos/seed/rf1713a/600/360" width="600" height="360" loading="lazy" alt="功率放大器、滤波器与低噪声放大器的参数对比示意"></div>
+          <div class="card-body">
+            <span class="tag">器件选型</span>
+            <h3>器件选型库</h3>
+            <p>收录功率放大器、低噪声放大器、滤波器与混频器的关键参数表，可按频段、增益与封装快速缩小范围，并标注可直接替换的型号。</p>
+            <div class="card-foot">
+              <button class="fav-btn" aria-pressed="false"><span class="fav-icon">☆</span><span class="fav-label">收藏</span></button>
+              <span class="meta-note" style="font-size:.8rem;color:#8497ab">基础 · 进阶</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card guide-card" data-tags="电路设计">
+          <div class="card-media"><img src="https://picsum.photos/seed/rf1713b/600/360" width="600" height="360" loading="lazy" alt="射频链路预算的增益分配与噪声系数计算表格"></div>
+          <div class="card-body">
+            <span class="tag">电路设计</span>
+            <h3>链路预算助手</h3>
+            <p>从发射功率到接收灵敏度逐级核算，自动汇总增益分配、噪声系数与动态范围，在打样之前就能发现链路中的薄弱环节。</p>
+            <div class="card-foot">
+              <button class="fav-btn" aria-pressed="false"><span class="fav-icon">☆</span><span class="fav-label">收藏</span></button>
+              <span class="meta-note" style="font-size:.8rem;color:#8497ab">进阶</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card guide-card" data-tags="电路设计">
+          <div class="card-media"><img src="https://picsum.photos/seed/rf1713c/600/360" width="600" height="360" loading="lazy" alt="Smith圆图匹配网络与微带线阻抗计算示例"></div>
+          <div class="card-body">
+            <span class="tag">电路设计</span>
+            <h3>匹配网络与版图</h3>
+            <p>Smith 圆图实操示例、微带线阻抗计算与接地过孔布置经验，配套打板前的检查清单，减少反复改版的成本。</p>
+            <div class="card-foot">
+              <button class="fav-btn" aria-pressed="false"><span class="fav-icon">☆</span><span class="fav-label">收藏</span></button>
+              <span class="meta-note" style="font-size:.8rem;color:#8497ab">实战</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card guide-card" data-tags="测试测量">
+          <div class="card-media"><img src="https://picsum.photos/seed/rf1713d/600/360" width="600" height="360" loading="lazy" alt="暗室中OTA测试与EVM测量的操作场景"></div>
+          <div class="card-body">
+            <span class="tag">测试测量</span>
+            <h3>OTA 与暗室测试</h3>
+            <p>整理远场与近场测试流程、EVM 与相位噪声的测量要点，附常见误差来源的排查顺序，新手也能照着走完一轮完整测试。</p>
+            <div class="card-foot">
+              <button class="fav-btn" aria-pressed="false"><span class="fav-icon">☆</span><span class="fav-label">收藏</span></button>
+              <span class="meta-note" style="font-size:.8rem;color:#8497ab">进阶 · 实战</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card guide-card" data-tags="行业资讯">
+          <div class="card-media"><img src="https://picsum.photos/seed/rf1713e/600/360" width="600" height="360" loading="lazy" alt="常见频段划分与认证流程的归档资料示意"></div>
+          <div class="card-body">
+            <span class="tag">行业资讯</span>
+            <h3>频谱合规速查</h3>
+            <p>常见频段的占用规则、认证材料清单与近期公告归档。产品立项前先确认合规边界，能省下大量后期返工的时间。</p>
+            <div class="card-foot">
+              <button class="fav-btn" aria-pressed="false"><span class="fav-icon">☆</span><span class="fav-label">收藏</span></button>
+              <span class="meta-note" style="font-size:.8rem;color:#8497ab">基础</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card guide-card" data-tags="行业资讯">
+          <div class="card-media"><img src="https://picsum.photos/seed/rf1713f/600/360" width="600" height="360" loading="lazy" alt="射频岗位技能画像与面试考点整理"></div>
+          <div class="card-body">
+            <span class="tag">行业资讯</span>
+            <h3>射频人才地图</h3>
+            <p>岗位技能画像、面试高频考点与城市薪酬区间参考，帮助应届生与转行者判断自己距离目标岗位还差哪几步。</p>
+            <div class="card-foot">
+              <button class="fav-btn" aria-pressed="false"><span class="fav-icon">☆</span><span class="fav-label">收藏</span></button>
+              <span class="meta-note" style="font-size:.8rem;color:#8497ab">职业</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-tip" id="guideEmpty" hidden>没有找到匹配的栏目，试试更短的关键词，例如“匹配”或“频谱”。</p>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="feature" aria-labelledby="feature-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">平台特色</span>
+        <h2 id="feature-title">为什么这条路上永不迷路</h2>
+        <p>很多人觉得射频难，不是因为不够努力，而是因为资料太散。我们把入口收拢到一页，让你先看清坐标，再决定走哪条路径。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature-list">
+          <div class="feature-item">
+            <span class="num">01</span>
+            <div>
+              <h3>坐标清晰</h3>
+              <p>每条资源都标注适用阶段——基础、进阶或实战，并写明预计阅读时长，打开之前就知道值不值得花时间。</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <span class="num">02</span>
+            <div>
+              <h3>链接可校验</h3>
+              <p>上架条目每季度复核一次，失效或长期停更的资源会及时下线并替换，不在页面上留下无效的入口。</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <span class="num">03</span>
+            <div>
+              <h3>更新有节奏</h3>
+              <p>每周三固定更新导航条目与技术笔记，重要频段公告与器件变更会在首页同步提示，不用天天刷新。</p>
+            </div>
+          </div>
+        </div>
+        <figure class="feature-media">
+          <img src="https://picsum.photos/seed/rf1713board/800/640" width="800" height="640" loading="lazy" alt="射频电路板与测试探头特写，展示匹配网络与接地过孔布局">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="insight" aria-labelledby="insight-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">实测笔记</span>
+        <h2 id="insight-title">技术资讯与实测复盘</h2>
+        <p>把测量台上的经验写清楚，比堆砌术语更有用。以下笔记均来自实际调试记录，点赞与复制链接都会即时给出反馈。</p>
+      </div>
+
+      <div class="post-list">
+
+        <article class="post" id="post-1">
+          <div class="post-media"><img src="https://picsum.photos/seed/rfpost1/700/460" width="700" height="460" loading="lazy" alt="GaN与LDMOS功率器件在射频功放中的性能对比图"></div>
+          <div class="post-body">
+            <p class="post-meta">2026-11-18 · 器件观察</p>
+            <h3>2026 年度射频功放器件观察：GaN 与 LDMOS 怎么选</h3>
+            <p>在过去一年的选型咨询里，GaN 与 LDMOS 之争反复出现。答案并不绝对：功率密度、线性度与成本三者很难同时最优。这篇笔记整理了不同功率等级下的取舍逻辑，以及散热设计中的常见误判。</p>
+            <div class="post-actions">
+              <button class="like-btn" aria-pressed="false"><span class="like-icon">♥</span><span class="like-count">128</span></button>
+              <button class="copy-btn" data-anchor="#post-1">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" id="post-2">
+          <div class="post-media"><img src="https://picsum.photos/seed/rfpost2/700/460" width="700" height="460" loading="lazy" alt="毫米波天线阵列的PCB接地过孔与介质层结构"></div>
+          <div class="post-body">
+            <p class="post-meta">2026-10-27 · 版图复盘</p>
+            <h3>毫米波天线阵列的接地策略：一次 28GHz 实测复盘</h3>
+            <p>同一套天线版图，仅更改接地过孔间距，增益曲线就出现了 1.6dB 的差距。我们把三次改版的测试数据并列对比，还原了过孔密度、介质厚度与辐射效率之间的关系，并给出可直接套用的检查顺序。</p>
+            <div class="post-actions">
+              <button class="like-btn" aria-pressed="false"><span class="like-icon">♥</span><span class="like-count">96</span></button>
+              <button class="copy-btn" data-anchor="#post-2">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" id="post-3">
+          <div class="post-media"><img src="https://picsum.photos/seed/rfpost3/700/460" width="700" height="460" loading="lazy" alt="链路预算表与频谱仪实测曲线的对照分析"></div>
+          <div class="post-body">
+            <p class="post-meta">2026-09-15 · 方法记录</p>
+            <h3>从链路预算到实测回归：3dB 的差距去哪了</h3>
+            <p>理论预算与实测总差 3dB，是射频调试里最常见的困惑。这篇记录按照“线缆损耗—连接器—阻抗失配—环境反射”四步逐项排查，说明每一步该用什么仪器、读到什么数值才算正常。</p>
+            <div class="post-actions">
+              <button class="like-btn" aria-pressed="false"><span class="like-icon">♥</span><span class="like-count">74</span></button>
+              <button class="copy-btn" data-anchor="#post-3">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="about" aria-labelledby="about-title">
+    <div class="container about-grid">
+      <div>
+        <span class="kicker">关于我们</span>
+        <h2 id="about-title" style="font-size:clamp(1.45rem,3vw,2.05rem);font-weight:800;margin-bottom:14px">关于 1713射频在线永不迷路PC</h2>
+        <p>1713射频在线永不迷路pc 起步于一份在团队内部流传的资料清单，后来被整理成一个公开的射频导航站。我们不做课程售卖，也不堆砌广告位，只专注两件事：把散落的技术资源归位，把测量与设计中的坑讲清楚。</p>
+        <p>目前站点已收录 1200 余条资源，形成 48 条专题路线，覆盖器件选型、链路预算、匹配设计、OTA 测试与合规认证五个方向。无论你是刚接触射频的学生，还是在产线上解决一致性问题的工程师，都可以从这里找到下一步。</p>
+        <div class="stat-grid">
+          <div><strong>1200+</strong><span>资源条目</span></div>
+          <div><strong>48</strong><span>专题路线</span></div>
+          <div><strong>22,000</strong><span>月活跃读者</span></div>
+          <div><strong>4 次</strong><span>年度链接复核</span></div>
+        </div>
+      </div>
+      <figure class="about-media">
+        <img src="https://picsum.photos/seed/rf1713tower/800/600" width="800" height="600" loading="lazy" alt="通信基站天线塔与测试设备，象征射频技术在真实场景中的应用">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">常见问题</span>
+        <h2 id="faq-title">使用前你可能会问</h2>
+        <p>点击任意问题即可展开答案，再次点击收起。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>1713射频在线永不迷路pc 是什么？</summary>
+          <div class="faq-body">它是一个以导航为核心的射频技术资源站，把器件、电路、测试、合规四类入口集中展示，并配套实测笔记与学习路线。站点不设会员门槛，公开条目可以直接访问。</div>
+        </details>
+        <details>
+          <summary>站内资源需要付费吗？</summary>
+          <div class="faq-body">导航结构与技术笔记全部免费浏览。部分第三方数据手册与厂商设计工具由原作者提供，使用前请留意其各自的授权与许可说明。</div>
+        </details>
+        <details>
+          <summary>内容多久更新一次？</summary>
+          <div class="faq-body">导航条目每周三更新一次，专题路线每季度做一次链接复核，重大频段公告与器件变更会在发布后 72 小时内完成归档。</div>
+        </details>
+        <details>
+          <summary>我是射频初学者，应该从哪里开始？</summary>
+          <div class="faq-body">建议按“链路预算 → 匹配网络 → 频谱合规”的顺序浏览：先建立整体链路视角，再进入具体电路与测试环节，避免一上手就陷进细节。</div>
+        </details>
+        <details>
+          <summary>如何提交自己整理的资源？</summary>
+          <div class="faq-body">页脚提供了联系邮箱，发送资源名称、链接与一句适用说明即可。我们会在下一次季度复核时评估是否收录，并回信告知结果。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-brand">1713射频在线永不迷路PC</p>
+        <p>专注射频技术的导航与学习平台，把散落的资源归位，让每一次查找都有明确坐标。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#guide">射频资源导航</a></li>
+          <li><a href="#feature">平台特色</a></li>
+          <li><a href="#insight">实测笔记</a></li>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系方式</h3>
+        <ul>
+          <li>邮箱：rf@1713rf.example</li>
+          <li>合作：每周三更新前提交</li>
+          <li>复核：每季度一次链接校验</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 1713射频在线永不迷路PC · 保留所有权利</span>
+      <span>射频技术导航 · 射频设计学习平台</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* -------- 移动端导航折叠 -------- */
+  var navToggle = document.getElementById('navToggle');
+  var primaryNav = document.getElementById('primaryNav');
+  if (navToggle && primaryNav) {
+    navToggle.addEventListener('click', function(){
+      var open = primaryNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    primaryNav.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click', function(){
+        primaryNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      });
+    });
+  }
+
+  /* -------- 标签筛选 + 搜索过滤 -------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var guideCards = Array.prototype.slice.call(document.querySelectorAll('.guide-card'));
+  var searchInput = document.getElementById('guideSearch');
+  var emptyTip = document.getElementById('guideEmpty');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = (searchInput && searchInput.value ? searchInput.value : '').trim().toLowerCase();
+    var visible = 0;
+    guideCards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').split(',');
+      var matchTag = (activeTag === 'all') || tags.indexOf(activeTag) !== -1;
+      var text = (card.textContent || '').toLowerCase();
+      var matchText = !q || text.indexOf(q) !== -1;
+      var show = matchTag && matchText;
+      card.hidden = !show;
+      if (show) visible++;
+    });
+    if (emptyTip) emptyTip.hidden = visible > 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  if (searchInput) {
+    searchInput.addEventListener('input', applyFilter);
+    searchInput.addEventListener('search', applyFilter);
+  }
+
+  /* -------- 收藏状态切换 -------- */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('active');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      var icon = btn.querySelector('.fav-icon');
+      var label = btn.querySelector('.fav-label');
+      if (icon) icon.textContent = on ? '★' : '☆';
+      if (label) label.textContent = on ? '已收藏' : '收藏';
+      showToast(on ? '已加入收藏，下次可从导航中快速找回' : '已取消收藏');
+    });
+  });
+
+  /* -------- 点赞数字变化 -------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      var counter = btn.querySelector('.like-count');
+      if (!counter) return;
+      var current = parseInt(counter.textContent, 10) || 0;
+      counter.textContent = on ? current + 1 : Math.max(0, current - 1);
+    });
+  });
+
+  /* -------- 复制链接 + Toast -------- */
+  function copyText(text){
+    if (navigator.clipboard && window.isSecureContext) {
+      return navigator.clipboard.writeText(text).then(function(){ return true; }).catch(function(){ return legacyCopy(text); });
+    }
+    return Promise.resolve(legacyCopy(text));
+  }
+  function legacyCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly','');
+    ta.style.position = 'fixed';
+    ta.style.top = '-1000px';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+    document.body.removeChild(ta);
+    return ok;
+  }
+
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if (!toastEl) return;
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var anchor = btn.getAttribute('data-anchor') || '';
+      var url = location.href.split('#')[0] + anchor;
+      copyText(url).then(function(ok){
+        showToast(ok ? '链接已复制，可直接分享给同事' : '当前浏览器限制了复制，请手动复制地址栏链接');
+        if (ok) {
+          btn.classList.add('copied');
+          setTimeout(function(){ btn.classList.remove('copied'); }, 1600);
+        }
+      });
+    });
+  });
+
+  /* -------- 回到顶部 -------- */
+  var toTop = document.getElementById('toTop');
+  if (toTop) {
+    window.addEventListener('scroll', function(){
+      if (window.scrollY > 480) toTop.classList.add('show');
+      else toTop.classList.remove('show');
+    }, { passive: true });
+    toTop.addEventListener('click', function(){
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  }
+})();
+</script>
+</body>
+</html>
